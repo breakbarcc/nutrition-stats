@@ -1,8 +1,18 @@
-# Disclaimer
+# Nutrition Stats
+
+![Latest release](https://img.shields.io/github/v/release/breakbarcc/nutrition-stats?style=for-the-badge&labelColor=%23131519&color=%23002b10)
+![Downloads](https://img.shields.io/github/downloads/breakbarcc/nutrition-stats/total?style=for-the-badge&labelColor=%23131519&color=%23002b10)
+
+Shows food stats in the guild storage: hover a guild feast and its duration and bonuses appear right in the game's
+own tooltip.
+
+![Guild storage tooltip of Cilantro Lime Sous-Vide Steak with its nourishment stats](images/guild-storage-tooltip.webp)
+
+## Disclaimer
 
 > [!CAUTION]
-> ## Modifying Guild Wars 2 through any third party software is not supported by ArenaNet nor by any of its partners.
-> ## You are using this addon at your own risk.
+>  Modifying Guild Wars 2 through any third party software is not supported by ArenaNet nor by any of its partners.
+>  You are using this addon at your own risk.
 
 > [!IMPORTANT]
 > This addon only adds information to a tooltip. It does not automate any actions and makes no network requests.
@@ -12,21 +22,8 @@
 >
 > The source code is not public. This repository only provides releases.
 
-## To ArenaNet
-
-### Please reach out to us by [creating an issue](../../issues) for concerns, takedown requests or review requests for the codebase.
-
----
-
-![Latest release](https://img.shields.io/github/v/release/breakbarcc/nutrition-stats?style=for-the-badge&labelColor=%23131519&color=%230F79AA)
-![Downloads](https://img.shields.io/github/downloads/breakbarcc/nutrition-stats/total?style=for-the-badge&labelColor=%23131519&color=%230F79AA)
-
-# Nutrition Stats
-
-Shows food stats in the guild storage: hover a guild feast and its duration and bonuses appear right in the game's
-own tooltip.
-
-![Guild storage tooltip of Cilantro Lime Sous-Vide Steak with its nourishment stats](images/guild-storage-tooltip.webp)
+> ### To ArenaNet
+> Please reach out to us by [creating an issue](../../issues) for concerns, takedown requests or review requests for the codebase.
 
 ## Installation
 
@@ -45,8 +42,7 @@ own tooltip.
 
 The addon looks up a few functions of the game client in memory and appends the stats to the description of the
 guild storage tooltip while the game is running. The stats come from a built-in table based on the
-[Guild Wars 2 Wiki](https://wiki.guildwars2.com/) in the respective languages; where no German wiki page exists, the
-values are translated from English.
+[Guild Wars 2 Wiki](https://wiki.guildwars2.com/) in the respective languages.
 
 ## Limitations
 
